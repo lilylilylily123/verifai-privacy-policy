@@ -75,4 +75,4 @@ We may update this policy from time to time. Material changes will be reflected 
 
 ## 10. Contact
 
-Questions or deletion requests: **stephanie@crackerjackmarketing.com**
+Questions or deletion requests: **aksg656@icloud.com**
